@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Search Pro - 100% Working</title>
+    <link rel="stylesheet" href="style11.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <h1 class="logo">
+                    <i class="fas fa-film"></i> MoviePro
+                </h1>
+                <div class="header-stats">
+                    <span class="stat-item"><i class="fas fa-award"></i> <span id="trendingCount">0</span> Results</span>
+                </div>
+            </div>
+        </header>
+
+        <main class="search-section">
+            <div class="search-container">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Search movies... (Try 'Avengers')">
+                    <button id="searchBtn" class="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div id="loading" class="loading hidden">
+                <div class="spinner"></div>
+                <span>Searching...</span>
+            </div>
+
+            <div class="search-stats hidden" id="searchStats">
+                <span id="resultsCount">0</span> movies found
+            </div>
+        </main>
+
+        <section id="moviesGrid" class="movies-grid hidden"></section>
+
+        <div id="errorMsg" class="error-container hidden">
+            <i class="fas fa-exclamation-triangle"></i>
+            <h3>No Results Found</h3>
+            <p>Try: Avengers, Inception, Matrix, Titanic</p>
+        </div>
+
+        <section class="trending-section" id="trendingSection">
+            <h2><i class="fas fa-fire"></i> Popular Movies</h2>
+            <div id="trendingMovies" class="movies-slider"></div>
+        </section>
+    </div>
+
+    <script src="script11.js"></script>
+</body>
+</html>
